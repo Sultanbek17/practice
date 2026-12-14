@@ -15,4 +15,4 @@ print("result: ", result)
 '''
 
 # to see builtin tools
-print(dir(__builtins__))
+# print(dir(__builtins__))
