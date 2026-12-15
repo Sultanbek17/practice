@@ -6,7 +6,7 @@ print(message)
 result = type(message)
 print("result: ", result)
 
-# Dunder __builtins__ , __init__
+# Dunder(double underscore) __builtins__ , __init__
 
 ''' In Python there are builtin tools:
     (1) TYPES > int, float, str, list, dict
