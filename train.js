@@ -1,24 +1,71 @@
-console.log("[5] - MITASK E >>>\n");
+console.log("[6] - MITASK F >>>\n");
 
 // Masalani izohi:
-// Shunday function tuzing, u bitta string argumentni qabul qilib o'sha stringni teskari qilib return qilsin.
-// MASALAN: getReverse("hello") return qilsin "olleh"
+// Yagona string argumentga ega findDoublers nomli function tuzing.
+// Agar stringda bittadan ortiq bir xil harflar ishtirok etgan bo'lsa true yokida false natija qaytarsin.
+// MASALAN: findDoublers("hello"); natija true qaytadi. Sababi ikki marotaba takrorlangan 'll' harfi mavjud!
 
-// ====== Masalani yechimi ========
+// ======= masalani yechimi =========
 
-function getReverse(a) {
-    // reverse() faqat array bilan ishlaydi
-    // shunga stringni arrayga aylantiramiz va ondan keyin qaytadan stringga birlashtiramiz
-    const reversed = a.split("").reverse().join("");
+// boshida oddiy jaydaricha ichma-ich looplar bilan ishladim
+// function findDoublers(a) {
+//     for (let i = 0; i < a.length; i++) {
+//         for (let j = i + 1; j < a.length; j++) {
+//             // har bir harfni o'zidan keyingi barcha harflar bilan solishtiradi
+//             if (a[i] === a[j]) {
+//                 return true;
+//             }
+//         }
+//     }
+//     return false;
+// }
 
-    return reversed;
+// bu yerda indexOf va lastIndexOf metodlaridan foydalandim
+
+function findDoublers(a) {
+    for (let i = 0; i < a.length; i++) {
+        // osha harf stringda yana uchrasa
+        if (a.indexOf(a[i]) !== a.lastIndexOf(a[i])) {
+            return true;
+        }
+    }
+
+    // hech qaysi harf takrorlanmasa
+    return false;
 }
 
-const result1 = getReverse("hello");
+const result1 = findDoublers("hello");
 console.log('result of ("hello") is >> ', result1);
 
-const result3 = getReverse("MIT group");
-console.log('result of ("MIT group") is >> ', result3);
+const result2 = findDoublers("salom");
+console.log('result of ("salom") is >> ', result2);
 
-const result4 = getReverse("12345");
-console.log('result of ("12345") is >> ', result4);
+const result3 = findDoublers("mitgroup");
+console.log('result of ("mitgroup") is >> ', result3);
+
+
+
+// console.log("[5] - MITASK E >>>\n");
+
+// // Masalani izohi:
+// // Shunday function tuzing, u bitta string argumentni qabul qilib o'sha stringni teskari qilib return qilsin.
+// // MASALAN: getReverse("hello") return qilsin "olleh"
+
+// // ====== Masalani yechimi ========
+
+// function getReverse(a) {
+//     // reverse() faqat array bilan ishlaydi
+//     // shunga stringni arrayga aylantiramiz va ondan keyin qaytadan stringga birlashtiramiz
+//     const reversed = a.split("").reverse().join("");
+
+//     return reversed;
+// }
+
+// const result1 = getReverse("hello");
+// console.log('result of ("hello") is >> ', result1);
+
+// const result3 = getReverse("MIT group");
+// console.log('result of ("MIT group") is >> ', result3);
+
+// const result4 = getReverse("12345");
+// console.log('result of ("12345") is >> ', result4);
