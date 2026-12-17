@@ -1,4 +1,38 @@
-console.log("[6] - MITASK F >>>\n");
+console.log("[7] - MITASK K >>>\n");
+
+// Masalani izohi:
+// Shunday function yozing, u string qabul qilsin va string ichidagi unli harflar sonini qaytarsin.
+// MASALAN: countVowels("string") return 1;
+
+// ====== Masalani yechimi ========
+
+function countVowels(a) {
+    // unli harflarni bitta stringda saqlab berilgan string bilan solishtiramiz
+    const vowels = "aeiou";
+    let count = 0;   // for counting
+
+    for (let i = 0; i < a.length; i++) {
+        if (vowels.includes(a[i])) {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+const result1 = countVowels("string");
+console.log('result of ("string") is >> ', result1);
+
+const result2 = countVowels("hello");
+console.log('result of ("hello") is >> ', result2);
+
+const result3 = countVowels("mitgroup");
+console.log('result of ("mit group") is >> ', result3);
+
+
+
+
+// console.log("[6] - MITASK F >>>\n");
 
 // Masalani izohi:
 // Yagona string argumentga ega findDoublers nomli function tuzing.
@@ -22,26 +56,26 @@ console.log("[6] - MITASK F >>>\n");
 
 // bu yerda indexOf va lastIndexOf metodlaridan foydalandim
 
-function findDoublers(a) {
-    for (let i = 0; i < a.length; i++) {
-        // osha harf stringda yana uchrasa
-        if (a.indexOf(a[i]) !== a.lastIndexOf(a[i])) {
-            return true;
-        }
-    }
+// function findDoublers(a) {
+//     for (let i = 0; i < a.length; i++) {
+//         // osha harf stringda yana uchrasa
+//         if (a.indexOf(a[i]) !== a.lastIndexOf(a[i])) {
+//             return true;
+//         }
+//     }
 
-    // hech qaysi harf takrorlanmasa
-    return false;
-}
+//     // hech qaysi harf takrorlanmasa
+//     return false;
+// }
 
-const result1 = findDoublers("hello");
-console.log('result of ("hello") is >> ', result1);
+// const result1 = findDoublers("hello");
+// console.log('result of ("hello") is >> ', result1);
 
-const result2 = findDoublers("salom");
-console.log('result of ("salom") is >> ', result2);
+// const result2 = findDoublers("salom");
+// console.log('result of ("salom") is >> ', result2);
 
-const result3 = findDoublers("mitgroup");
-console.log('result of ("mitgroup") is >> ', result3);
+// const result3 = findDoublers("mitgroup");
+// console.log('result of ("mitgroup") is >> ', result3);
 
 
 
